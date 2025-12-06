@@ -1,0 +1,8 @@
+ <!-- demonstrate PHP variables.  --> 
+<?php 
+
+$a=10;
+$b=20;
+$c=$a+$b;
+echo "The sum is =".$c;
+?>
